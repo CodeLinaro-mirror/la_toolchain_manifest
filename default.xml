@@ -15,7 +15,6 @@
   <project path="clang" name="toolchain/clang" />
   <project path="cloog" name="toolchain/cloog" />
   <project path="compiler-rt" name="toolchain/compiler-rt" />
-  <project path="expat" name="toolchain/expat" />
   <project path="gcc" name="toolchain/gcc" />
   <project path="gdb" name="toolchain/gdb" />
   <project path="gmp" name="toolchain/gmp" />

@@ -27,6 +27,7 @@
   <project path="perl" name="toolchain/perl" />
   <project path="ppl" name="toolchain/ppl" />
   <project path="python" name="toolchain/python" />
+  <project path="sed" name="toolchain/sed" />
   <project path="yasm" name="toolchain/yasm" />
 
 </manifest>
